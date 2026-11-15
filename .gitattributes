@@ -1,0 +1,8 @@
+# 统一换行符，避免 Windows 提交后在 GitHub 显示整文件改动
+* text=auto eol=lf
+
+*.md   text eol=lf
+*.json text eol=lf
+*.png  binary
+*.jpg  binary
+*.gif  binary
